@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Menú · Momoto Café</title>
+  <meta name="description" content="Menú de Momoto Café: espresso bar caliente y helado, matcha, smoothies, mocktails, cócteles, desayunos, paninis, hamburguesas y más. Precios en córdobas.">
+  <!-- DEMO: keeps search engines out until the owner approves the site. Remove at launch. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0d0d0d">
+  <meta property="og:title" content="Menú · Momoto Café">
+  <meta property="og:image" content="assets/brand/og.jpg">
+  <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body class="page-menu" data-mood="dark">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="topbar"><span>Abierto todos los días · 8:00 am – 8:00 pm</span></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo" aria-label="Momoto Café, inicio">
+        <img src="assets/brand/logo-cream.png" alt="Momoto Café" width="150" height="65">
+      </a>
+      <nav class="header-nav" aria-label="Principal">
+        <a href="menu.html" aria-current="page">Menú</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="index.html#ubicaciones">Ubicaciones</a>
+        <a href="https://www.pedidosyani.com.ni/cadenas/momoto-cafe" class="btn btn--gold btn--sm" target="_blank" rel="noopener">Pedir a domicilio</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <nav aria-label="Principal (móvil)">
+      <a href="index.html">Inicio</a>
+      <a href="menu.html" aria-current="page">Menú</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="index.html#ubicaciones">Ubicaciones</a>
+      <a href="https://www.pedidosyani.com.ni/cadenas/momoto-cafe" target="_blank" rel="noopener">Pedir a domicilio</a>
+    </nav>
+    <p class="mobile-menu-foot">@momotocafenic</p>
+  </div>
+
+  <main id="main" class="carta">
+    <!-- COVER — like the printed menu: "M E N Ú", the logo, the hours, and an index -->
+    <header class="carta-cover" data-mood="dark">
+      <p class="carta-kicker" data-split>Menú</p>
+      <img class="carta-logo" src="assets/brand/logo-cream.png" alt="Momoto Café" width="1031" height="447" data-reveal="blur" style="--d:2">
+      <p class="carta-hours" data-reveal style="--d:4">Lunes a domingo · 8:00 am – 8:00 pm</p>
+      <!-- Index: filled from data/menu.json. Cover + index fit in one screen. -->
+      <nav class="carta-index" id="menuIndex" aria-label="Índice del menú" data-reveal style="--d:5"></nav>
+      <a class="carta-pdf" href="assets/menu-momoto-batahola-2026.pdf" download data-reveal style="--d:6">Descargar en PDF</a>
+    </header>
+
+    <!-- Slim sticky bar with the categories (filled from data/menu.json) -->
+    <nav class="carta-bar" id="menuNav" aria-label="Categorías del menú"></nav>
+
+    <!-- Bebidas (cream paper) and Comida (charcoal), filled from data/menu.json by js/main.js §6 -->
+    <div id="menuRoot" class="carta-body" aria-live="polite">
+      <noscript><p class="menu-fallback">Para ver el menú, <a href="assets/menu-momoto-batahola-2026.pdf">descarga el PDF</a>.</p></noscript>
+    </div>
+    <p class="carta-note" id="menuNote"></p>
+
+    <section class="carta-end" data-mood="dark">
+      <p class="script" data-reveal>¿Para llevar?</p>
+      <div class="cta-actions" data-reveal style="--d:1">
+        <a class="btn btn--gold" href="https://www.pedidosyani.com.ni/cadenas/momoto-cafe" target="_blank" rel="noopener">Pedir en PedidosYa</a>
+        <a class="btn btn--ghost" href="https://wa.me/50586568304?text=Hola%20Momoto%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener" data-wa-open>Pedir por WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img class="footer-logo" src="assets/brand/logo-gold.png" alt="Momoto Café" width="420" height="182" loading="lazy" data-reveal="blur">
+    <div class="footer-cols">
+      <div>
+        <h3>Visítanos</h3>
+        <p><a href="index.html#ubicaciones">Batahola Sur</a><br><a href="index.html#ubicaciones">Plaza Natura</a><br><a href="index.html#ubicaciones">Distrito Diseño</a></p>
+      </div>
+      <div>
+        <h3>Horario</h3>
+        <p>Batahola: lunes a domingo<br>8:00 am – 8:00 pm</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p><a href="https://wa.me/50586568304" target="_blank" rel="noopener">WhatsApp 8656 8304</a><br>
+        <a href="https://www.pedidosyani.com.ni/cadenas/momoto-cafe" target="_blank" rel="noopener">PedidosYa</a><br>
+        <a href="https://www.instagram.com/momotocafenic/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/momotocafenic" target="_blank" rel="noopener">Facebook</a></p>
+      </div>
+      <div>
+        <h3>Explora</h3>
+        <p><a href="menu.html">Menú</a><br><a href="nosotros.html">Nosotros</a><br><a href="assets/menu-momoto-batahola-2026.pdf" download>Menú en PDF</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-year></span> Momoto Café · Managua, Nicaragua</p>
+      <p class="script">todos los días</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp: works as a plain link; with JavaScript it opens a small chat panel (js/main.js §8) -->
+  <a class="wa-fab" id="waFab" href="https://wa.me/50586568304" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path transform="translate(6.9 6.9) scale(.43)" fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+  </a>
+</body>
+</html>

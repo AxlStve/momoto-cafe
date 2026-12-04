@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Momoto Café · Café de especialidad en Managua</title>
+  <meta name="description" content="Momoto Café: espresso bar, bebidas frías, matcha, brunch y paninis en Managua. Abierto de lunes a domingo de 8:00 am a 8:00 pm. Pide a domicilio por PedidosYa.">
+  <!-- DEMO: keeps search engines out until the owner approves the site. Remove at launch. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0d0d0d">
+
+  <!-- Preview when the link is shared on WhatsApp / Facebook / Instagram -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Momoto Café · Managua">
+  <meta property="og:description" content="Ir por un café, un plan de todos los días. Espresso bar, matcha, brunch y más.">
+  <meta property="og:image" content="assets/brand/og.jpg"><!-- TODO(deploy): use the full https:// address once the domain exists -->
+  <meta property="og:locale" content="es_NI">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+
+  <!-- Raleway = the font of the logo and the printed menu. Mrs Saint Delafield = script accents, like "Café" in the logo. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="assets/img/hero-wide.webp" media="(min-width: 900px)">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="js/main.js" defer></script>
+
+  <!-- Tells Google this is a café, with its hours: helps the Google results/Maps card. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Momoto Café",
+    "servesCuisine": ["Café", "Brunch"],
+    "priceRange": "C$75 – C$750",
+    "address": { "@type": "PostalAddress", "streetAddress": "Aldeas SOS 1 c. al sur, 1 c. al oeste, Batahola Sur", "addressLocality": "Managua", "addressCountry": "NI" },
+    "openingHours": "Mo-Su 08:00-20:00",
+    "sameAs": ["https://www.instagram.com/momotocafenic/", "https://www.facebook.com/momotocafenic"]
+  }
+  </script>
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <div class="topbar">
+    <span>Abierto todos los días · 8:00 am – 8:00 pm</span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo" aria-label="Momoto Café, inicio">
+        <img src="assets/brand/logo-cream.png" alt="Momoto Café" width="150" height="65">
+      </a>
+      <nav class="header-nav" aria-label="Principal">
+        <a href="menu.html">Menú</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="#ubicaciones">Ubicaciones</a>
+        <a href="https://www.pedidosyani.com.ni/cadenas/momoto-cafe" class="btn btn--gold btn--sm" target="_blank" rel="noopener">Pedir a domicilio</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <nav aria-label="Principal (móvil)">
+      <a href="index.html" aria-current="page">Inicio</a>
+      <a href="menu.html">Menú</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="#ubicaciones">Ubicaciones</a>
+      <a href="https://www.pedidosyani.com.ni/cadenas/momoto-cafe" target="_blank" rel="noopener">Pedir a domicilio</a>
+    </nav>
+    <p class="mobile-menu-foot">@momotocafenic</p>
+  </div>
+
+  <!--
+    STAGE: full-screen backgrounds fixed behind the page; one per section (data-layer = data-section).
+    • Computer: the wide photo.  • Phone: the tall photo, or the vertical video when there is one.
+    Videos only download when their section is reached (data-src), and only on the device that shows them.
+  -->
+  <div class="stage" aria-hidden="true">
+    <div class="stage-layer is-active" data-layer="hero">
+      <picture><source media="(min-width: 900px)" srcset="assets/img/hero-wide.webp"><img src="assets/video/hero-poster.webp" alt=""></picture>
+      <video class="on-phone" muted loop playsinline preload="none" poster="assets/video/hero-poster.webp" data-src="assets/video/hero.mp4"></video>
+    </div>
+    <div class="stage-layer" data-layer="intro">
+      <picture><source media="(min-width: 900px)" srcset="assets/img/intro-wide.webp"><img src="assets/img/intro-tall.webp" alt="" loading="lazy"></picture>
+    </div>
+    <div class="stage-layer is-bright" data-layer="espresso">
+      <picture><source media="(min-width: 900px)" srcset="assets/img/espresso-wide.webp"><img src="assets/img/espresso-tall.webp" alt="" loading="lazy"></picture>
+      <video class="on-phone" muted loop playsinline preload="none" poster="assets/video/espresso-poster.webp" data-src="assets/video/espresso.mp4"></video>
+    </div>
+    <div class="stage-layer" data-layer="frios">
+      <picture><source media="(min-width: 900px)" srcset="assets/img/frios-wide.webp"><img src="assets/img/frios-tall.webp" alt="" loading="lazy"></picture>
+      <video class="on-phone" muted loop playsinline preload="none" poster="assets/video/matcha-poster.webp" data-src="assets/video/matcha.mp4"></video>
+    </div>
+    <div class="stage-layer is-bright" data-layer="cocina">
+      <picture><source media="(min-width: 900px)" srcset="assets/img/cocina-wide.webp"><img src="assets/img/cocina-tall.webp" alt="" loading="lazy"></picture>
+      <video class="on-phone" muted loop playsinline preload="none" poster="assets/video/cocina-poster.webp" data-src="assets/video/cocina.mp4"></video>
+    </div>
+    <div class="stage-layer" data-layer="detalles">
+      <picture><source media="(min-width: 900px)" srcset="assets/img/detalles-wide.webp"><img src="assets/img/detalles-tall.webp" alt="" loading="lazy"></picture>
+    </div>
+    <div class="stage-shade"></div>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" data-section="hero">
+      <!-- The logo assembles itself: "MOMOTO" comes into focus, the line draws, "Café" is written.
+           Three copies of the same logo image, each showing one part (css §6, .logo-anim). -->
+      <div class="hero-content">
+        <h1 class="logo-anim" aria-label="Momoto Café">
+          <img class="logo-part logo-part--name" src="assets/brand/logo-cream.png" alt="" width="1031" height="447">
+          <img class="logo-part logo-part--line" src="assets/brand/logo-cream.png" alt="" width="1031" height="447">
+          <img class="logo-part logo-part--script" src="assets/brand/logo-cream.png" alt="" width="1031" height="447">
+        </h1>
+        <p class="hero-subtitle hero-late">Café de especialidad · Managua</p>
+        <div class="hero-actions hero-late hero-late--2">
+          <a class="btn btn--gold" href="menu.html">Ver menú</a>
+          <a class="btn btn--ghost" href="https://www.pedidosyani.com.ni/cadenas/momoto-cafe" target="_blank" rel="noopener">Pedir a domicilio</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#intro" aria-label="Bajar"><span></span></a>
+    </section>
+
+    <!-- MANIFESTO — lines taken from Momoto's own reels.
+         The section stays pinned while you scroll; each line lights up in turn (js/main.js §6b). -->
+    <section class="manifesto" id="intro" data-section="intro">
+      <div class="manifesto-pin">
+      <p class="manifesto-lines">
+        <span data-line data-split>Si llueve.</span>
+        <span data-line data-split>Si está soleado.</span>
+        <span data-line data-split>Si hace calor.</span>
+        <span data-line data-split>Si voy a trabajar.</span>
+        <span data-line data-split>Si tengo sueño.</span>
+      </p>
+      <p class="manifesto-end" data-line>Ir por un café, un plan de <em class="script">todos los días</em></p>
+      </div>
+    </section>
+
+    <!-- PANELS: text + (on computers) a vertical reel card -->
+    <section class="panel" id="espresso" data-section="espresso">
+      <div class="panel-content">
+        <p class="panel-label script" data-reveal>Espresso bar</p>
+        <h2 class="panel-title" data-split>Hecho al momento</h2>
+        <!-- TODO(owner): confirm the brewing methods (source: TN8 interview, January 2024) -->
+        <p class="panel-text" data-reveal style="--d:2">Del espresso doppio al flat white, cada taza se prepara frente a ti. Y si quieres ir sin prisa, pide un filtrado: V60, Chemex, prensa francesa o el chorreado nica de siempre.</p>
+        <ul class="chips" data-reveal style="--d:3" aria-label="Favoritos de la casa">
+          <li>★ Key Pie Latte</li><li>★ Flat White</li><li>★ Pana Latte</li>
+        </ul>
+        <a class="link-arrow" href="menu.html#espresso-caliente" data-reveal style="--d:4">Bebidas calientes</a>
+      </div>
+      <figure class="reel on-computer" data-reel>
+        <video muted loop playsinline preload="none" poster="assets/video/espresso-poster.webp" data-src="assets/video/espresso.mp4"></video>
+      </figure>
+    </section>
+
+    <section class="panel panel--right" data-section="frios">
+      <div class="panel-content">
+        <p class="panel-label script" data-reveal>Bien frío</p>
+        <h2 class="panel-title" data-split>Fríos y matcha</h2>
+        <p class="panel-text" data-reveal style="--d:2">Para el calor de Managua: iced lattes, frappés, cold brew y una barra de matcha con mango, fresa, arándano o banano. ¿Algo diferente? El Mont Blanc lleva cold brew, naranja navel y cold foam de vainilla.</p>
+        <ul class="chips" data-reveal style="--d:3" aria-label="Favoritos de la casa">
+          <li>★ Iced Honey Cold Foam</li><li>★ Citrus Matcha</li><li>★ Frappé Chai</li>
+        </ul>
+        <a class="link-arrow" href="menu.html#espresso-helado" data-reveal style="--d:4">Bebidas frías</a>
+      </div>
+      <figure class="reel on-computer" data-reel>
+        <video muted loop playsinline preload="none" poster="assets/video/matcha-poster.webp" data-src="assets/video/matcha.mp4"></video>
+      </figure>
+    </section>
+
+    <section class="panel panel--right" data-section="cocina">
+      <div class="panel-content">
+        <p class="panel-label script" data-reveal>De la cocina</p>
+        <h2 class="panel-title" data-split>Brunch y algo más</h2>
+        <p class="panel-text" data-reveal style="--d:2">Desayuno típico con gallo pinto, bagels, omelettes, paninis y hamburguesas con papas incluidas. Para venir con hambre o quedarse toda la tarde.</p>
+        <ul class="chips" data-reveal style="--d:3" aria-label="Favoritos de la casa">
+          <li>★ Gallo Pinto Bowl</li><li>★ Momoto Club</li><li>★ Flat Burger</li>
+        </ul>
+        <a class="link-arrow" href="menu.html#desayunos" data-reveal style="--d:4">Ver la cocina</a>
+      </div>
+      <figure class="reel on-computer" data-reel>
+        <video muted loop playsinline preload="none" poster="assets/video/cocina-poster.webp" data-src="assets/video/cocina.mp4"></video>
+      </figure>
+    </section>
+
+    <section class="panel" data-section="detalles">
+      <div class="panel-content">
+        <h2 class="panel-title panel-title--sentence"><span data-split>El buen café también está en&nbsp;los</span> <em class="script" data-reveal style="--d:3">detalles</em></h2>
+        <p class="panel-text" data-reveal style="--d:4">El café no siempre se trata de energía. Muchas veces se trata simplemente de placer. Ven a trabajar, a reunirte o a no hacer nada: siempre hay una mesa esperándote.</p>
+        <a class="link-arrow" href="nosotros.html" data-reveal style="--d:5">Conoce nuestra historia</a>
+      </div>
+      <figure class="reel on-computer" data-reel>
+        <video muted loop playsinline preload="none" poster="assets/video/detalles-poster.webp" data-src="assets/video/detalles.mp4"></video>
+      </figure>
+    </section>
+
+    <!-- LOCATIONS (solid background from here on).
+         Click a card → the map shows that café (js/main.js §9). The map only loads when the section is near.
+         Sources: Batahola address/hours = Google Maps + their hours reel; Distrito Diseño address = its Google Maps listing.
+         TODO(owner): confirm hours of Plaza Natura and Distrito Diseño (taken from another public site, unverified). -->
+    <section class="locations" id="ubicaciones" aria-labelledby="locTitle">
+      <header class="section-head">
+        <p class="script" data-reveal>Visítanos</p>
+        <h2 id="locTitle" class="section-title" data-split>Ubicaciones</h2>
+        <p class="section-lead" data-reveal style="--d:2">Tres lugares en Managua para tu café de todos los días. Toca uno para verlo en el mapa.</p>
+      </header>
+      <div class="loc-layout">
+        <div class="loc-list">
+          <article class="loc-card is-active" data-reveal data-map="Momoto Café, Batahola Sur, Managua">
+            <button type="button" class="loc-select" aria-pressed="true"><span class="visually-hidden">Ver Batahola en el mapa</span></button>
+            <p class="loc-tag">Casa matriz</p>
+            <h3>Batahola Sur</h3>
+            <p>Aldeas SOS 1 c. al sur, 1 c. al oeste,<br>Calle Diagonal, Batahola Sur</p>
+            <p class="loc-hours"><span>Lunes a domingo</span><span>8:00 am – 8:00 pm</span></p>
+            <div class="loc-actions">
+              <a class="btn btn--gold btn--sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Momoto+Caf%C3%A9+Batahola+Sur+Managua" target="_blank" rel="noopener">Cómo llegar</a>
+            </div>
+          </article>
+          <article class="loc-card" data-reveal style="--d:1" data-map="Plaza Natura, Managua, Nicaragua">
+            <button type="button" class="loc-select" aria-pressed="false"><span class="visually-hidden">Ver Plaza Natura en el mapa</span></button>
+            <p class="loc-tag">Sucursal</p>
+            <h3>Plaza Natura</h3>
+            <p>Dentro de Plaza Natura,<br>Pista Suburbana</p>
+            <p class="loc-hours"><span>Lunes a sábado</span><span>8:00 am – 6:00 pm</span></p>
+            <div class="loc-actions">
+              <a class="btn btn--gold btn--sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Plaza+Natura+Managua" target="_blank" rel="noopener">Cómo llegar</a>
+              <a class="btn btn--ghost btn--sm" href="https://www.pedidosyani.com.ni/cadenas/momoto-cafe" target="_blank" rel="noopener">PedidosYa</a>
+            </div>
+          </article>
+          <article class="loc-card" data-reveal style="--d:2" data-map="Distrito Café by Momoto, Managua">
+            <button type="button" class="loc-select" aria-pressed="false"><span class="visually-hidden">Ver Distrito Diseño en el mapa</span></button>
+            <p class="loc-tag">Distrito Café by Momoto</p>
+            <h3>Distrito Diseño</h3>
+            <p>Contiguo al Parque Japonés, 75 vrs. al norte,<br>Los Robles</p>
+            <p class="loc-hours"><span>Lunes a sábado</span><span>9:00 am – 6:00 pm</span></p>
+            <div class="loc-actions">
+              <a class="btn btn--gold btn--sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Distrito+Caf%C3%A9+by+Momoto+Managua" target="_blank" rel="noopener">Cómo llegar</a>
+            </div>
+          </article>
+        </div>
+        <figure class="loc-map" data-reveal style="--d:1">
+          <iframe id="locMap" title="Mapa de Momoto Café Batahola Sur" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            data-src="https://maps.google.com/maps?q=Momoto%20Caf%C3%A9%2C%20Batahola%20Sur%2C%20Managua&amp;z=16&amp;output=embed"></iframe>
+          <figcaption class="loc-map-note">Mapa de Google · toca “Cómo llegar” para abrir la ruta en tu teléfono</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM STRIP -->
+    <section class="gallery" aria-labelledby="galTitle">
+      <header class="section-head section-head--row">
+        <div>
+          <p class="script" data-reveal>Síguenos</p>
+          <h2 id="galTitle" class="section-title" data-split>@momotocafenic</h2>
+        </div>
+        <a class="btn btn--ghost" href="https://www.instagram.com/momotocafenic/" target="_blank" rel="noopener" data-reveal>Ver Instagram</a>
+      </header>
+      <ul class="gallery-strip" data-reveal>
+        <li><img src="assets/img/galeria-1.webp" alt="Barista sirviendo leche en un vaso Momoto" loading="lazy" width="800" height="1000"></li>
+        <li><img src="assets/img/galeria-2.webp" alt="Iced latte Momoto en la mano" loading="lazy" width="800" height="1000"></li>
+        <li><img src="assets/img/galeria-3.webp" alt="Café filtrado servido en tabla de madera" loading="lazy" width="800" height="1000"></li>
+        <li><img src="assets/img/galeria-4.webp" alt="Barra de Momoto Café con plantas" loading="lazy" width="800" height="1000"></li>
+        <li><img src="assets/img/galeria-5.webp" alt="Latte con arte en taza blanca" loading="lazy" width="800" height="1000"></li>
+        <li><img src="assets/img/galeria-6.webp" alt="Cliente con café frente a la puerta de Distrito Diseño" loading="lazy" width="800" height="1000"></li>
+        <li><img src="assets/img/galeria-7.webp" alt="Café filtrado vertido en taza" loading="lazy" width="800" height="1000"></li>
+        <li><img src="assets/img/galeria-8.webp" alt="Vasos Momoto en estante de madera" loading="lazy" width="800" height="1000"></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img class="footer-logo" src="assets/brand/logo-gold.png" alt="Momoto Café" width="420" height="182" loading="lazy" data-reveal="blur">
+    <div class="footer-cols">
+      <div>
+        <h3>Visítanos</h3>
+        <p><a href="index.html#ubicaciones">Batahola Sur</a><br><a href="index.html#ubicaciones">Plaza Natura</a><br><a href="index.html#ubicaciones">Distrito Diseño</a></p>
+      </div>
+      <div>
+        <h3>Horario</h3>
+        <p>Batahola: lunes a domingo<br>8:00 am – 8:00 pm</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p><a href="https://wa.me/50586568304" target="_blank" rel="noopener">WhatsApp 8656 8304</a><br>
+        <a href="https://www.pedidosyani.com.ni/cadenas/momoto-cafe" target="_blank" rel="noopener">PedidosYa</a><br>
+        <a href="https://www.instagram.com/momotocafenic/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/momotocafenic" target="_blank" rel="noopener">Facebook</a></p>
+      </div>
+      <div>
+        <h3>Explora</h3>
+        <p><a href="menu.html">Menú</a><br><a href="nosotros.html">Nosotros</a><br><a href="assets/menu-momoto-batahola-2026.pdf" download>Menú en PDF</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-year></span> Momoto Café · Managua, Nicaragua</p>
+      <p class="script">todos los días</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp: works as a plain link; with JavaScript it opens a small chat panel (js/main.js §8) -->
+  <a class="wa-fab" id="waFab" href="https://wa.me/50586568304" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path transform="translate(6.9 6.9) scale(.43)" fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+  </a>
+</body>
+</html>

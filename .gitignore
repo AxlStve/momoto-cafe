@@ -1,0 +1,14 @@
+# The café's original full-size media: private and heavy. Backed up in OneDrive, not on GitHub.
+momoto-media-originales/
+
+# Study notes + downloaded third-party site (Onyx): kept local, not ours to publish.
+research/
+
+# Unrelated experiments and local backups
+example/
+*.zip
+
+# System / tooling
+node_modules/
+Thumbs.db
+.DS_Store

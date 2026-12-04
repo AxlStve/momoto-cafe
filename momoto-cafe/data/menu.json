@@ -1,0 +1,231 @@
+{
+  "fuente": "MENU BATAHOLA 2026.pdf",
+  "nota": "Precios en córdobas (C$) de la sucursal Batahola. Pueden variar en otras sucursales y en PedidosYa.",
+  "secciones": [
+    {
+      "id": "espresso-caliente",
+      "grupo": "Bebidas",
+      "titulo": "Espresso bar",
+      "subtitulo": "Caliente",
+      "icono": "taza",
+      "items": [
+        { "nombre": "Espresso Doppio", "descripcion": "Espresso doble. Aproximadamente 50 g de café extraídos a presión.", "precio": 90 },
+        { "nombre": "Americano", "descripcion": "La intensidad del espresso con agua caliente.", "precio": 75 },
+        { "nombre": "Cappuccino", "descripcion": "Espresso con leche vaporizada y espuma de leche en proporciones iguales.", "precio": 110 },
+        { "nombre": "Latte", "descripcion": "Espresso con leche vaporizada.", "precio": 110 },
+        { "nombre": "Key Pie Latte", "descripcion": "Espresso, leche, coco y un toque de ralladura de limón.", "precio": 140, "favorito": true },
+        { "nombre": "Flat White", "descripcion": "La intensidad del doble espresso con la suavidad de la leche vaporizada.", "precio": 152, "favorito": true },
+        { "nombre": "Pana", "descripcion": "Espresso con crema batida.", "precio": 93 },
+        { "nombre": "Pana Latte", "descripcion": "Espresso con leche vaporizada y crema batida.", "precio": 130, "favorito": true },
+        { "nombre": "Pana White Latte", "descripcion": "Espresso con leche vaporizada, chocolate blanco y crema batida.", "precio": 145 },
+        { "nombre": "Macchiato", "descripcion": "Doble espresso con espuma de leche.", "precio": 125 },
+        { "nombre": "Cortado", "descripcion": "Doble espresso con partes iguales de leche.", "precio": 150 },
+        { "nombre": "Babyccino", "descripcion": "Espresso con leche vaporizada, M&M's, crema batida y caramelo.", "precio": 145 },
+        { "nombre": "Moccacino", "descripcion": "Espresso con leche vaporizada, cacao molido y chocolate.", "precio": 125 },
+        { "nombre": "White Moccacino", "descripcion": "Espresso con leche vaporizada, espuma de leche y chocolate blanco.", "precio": 125, "favorito": true },
+        { "nombre": "Chocolate Caliente", "descripcion": "Chocolate, cacao molido y leche vaporizada.", "precio": 130 },
+        { "nombre": "Matcha Latte", "descripcion": "Leche vaporizada con matcha.", "precio": 154 },
+        { "nombre": "Chai Latte", "descripcion": "Té de canela con especias y leche vaporizada.", "precio": 154 }
+      ],
+      "notas": [
+        "Extra de leche vegetal C$30",
+        "Extra de shot de espresso C$45"
+      ]
+    },
+    {
+      "id": "espresso-helado",
+      "grupo": "Bebidas",
+      "titulo": "Espresso bar",
+      "subtitulo": "Helado",
+      "icono": "vaso-helado",
+      "items": [
+        { "nombre": "Iced Latte", "descripcion": "Espresso y leche de tu elección sobre cubos de hielo.", "precio": 125 },
+        { "nombre": "Iced Caramel Latte", "descripcion": "Espresso, leche de tu elección y caramelo, sobre cubos de hielo.", "precio": 145, "favorito": true },
+        { "nombre": "Iced Moka Latte", "descripcion": "Espresso, leche de tu elección y chocolate, sobre cubos de hielo.", "precio": 145 },
+        { "nombre": "Iced White Moka Latte", "descripcion": "Espresso, leche de tu elección y chocolate blanco, sobre cubos de hielo.", "precio": 160 },
+        { "nombre": "Iced Pink Latte", "descripcion": "Espresso, leche de tu elección y fresa, sobre cubos de hielo.", "precio": 140 },
+        { "nombre": "Iced Chai Latte", "descripcion": "Té de canela con especias y leche de tu elección, sobre cubos de hielo.", "precio": 160 },
+        { "nombre": "Iced Americano", "descripcion": "Espresso y agua sobre cubos de hielo.", "precio": 105 },
+        { "nombre": "Iced Affogato", "descripcion": "Espresso, helado de vainilla y leche de tu elección.", "precio": 160 },
+        { "nombre": "Frappé Momoto", "descripcion": "Espresso, leche de tu elección y sirope.", "precio": 130 },
+        { "nombre": "Frappé Oreo", "descripcion": "Espresso, leche de tu elección, Oreo, chocolate y sirope simple.", "precio": 150 },
+        { "nombre": "Frappé Chocolate", "descripcion": "Espresso, leche de tu elección, cacao, chocolate y sirope simple.", "precio": 150 },
+        { "nombre": "Frappé Caramelo", "descripcion": "Espresso, leche de tu elección, caramelo y sirope simple.", "precio": 150 },
+        { "nombre": "Frappé Chai", "descripcion": "Té de canela con especias, espresso y leche de tu elección.", "precio": 175, "favorito": true },
+        { "nombre": "Shakerato Blanco", "descripcion": "Espresso, chocolate blanco y leche, agitados con hielo para una textura suave y espumosa.", "precio": 160 },
+        { "nombre": "Iced Honey Cold Foam", "descripcion": "Doble shot de espresso, miel, sal marina y cold foam.", "precio": 170, "favorito": true },
+        { "nombre": "Mont Blanc", "descripcion": "Naranja navel, cold brew, cold foam de vainilla y ralladura de naranja.", "precio": 205 },
+        { "nombre": "Creme Mokacino", "descripcion": "Espresso y leche de tu elección con cold foam de chocolate y cacao molido, sobre cubos de hielo.", "precio": 185, "favorito": true }
+      ],
+      "notas": [
+        "Extra de leche vegetal C$30"
+      ]
+    },
+    {
+      "id": "matcha",
+      "grupo": "Bebidas",
+      "titulo": "Matcha",
+      "icono": "matcha",
+      "items": [
+        { "nombre": "Blueberry Matcha Latte", "descripcion": "Matcha y leche de tu elección con arándanos, sobre cubos de hielo.", "precio": 185 },
+        { "nombre": "Mango Matcha Latte", "descripcion": "Matcha y leche de tu elección con mango, sobre cubos de hielo.", "precio": 170, "favorito": true },
+        { "nombre": "Banana Matcha Latte", "descripcion": "Matcha y leche de tu elección licuada con banano, sobre cubos de hielo.", "precio": 180 },
+        { "nombre": "Fresa Matcha Latte", "descripcion": "Matcha y leche de tu elección con fresa, sobre cubos de hielo.", "precio": 170 },
+        { "nombre": "Citrus Matcha", "descripcion": "Matcha agitado con hielo, limón, miel y sal.", "precio": 185, "favorito": true },
+        { "nombre": "Iced Matcha Latte", "descripcion": "Matcha, leche de tu elección y sirope, sobre cubos de hielo.", "precio": 161 }
+      ]
+    },
+    {
+      "id": "smoothies",
+      "grupo": "Bebidas",
+      "titulo": "Smoothies",
+      "icono": "smoothie",
+      "items": [
+        { "nombre": "Verano en Hawái", "descripcion": "Mango y kiwi.", "precio": 173 },
+        { "nombre": "Frutos Salvajes", "descripcion": "Fresa y arándano.", "precio": 161 },
+        { "nombre": "Morado Silvestre", "descripcion": "Arándano, fresa y moras.", "precio": 161 },
+        { "nombre": "Rosa Tropical", "descripcion": "Kiwi y fresa.", "precio": 173 },
+        { "nombre": "Chunky Monkey", "descripcion": "Mantequilla de maní, chocolate, cacao, banano y leche.", "precio": 185, "favorito": true },
+        { "nombre": "Frebano", "descripcion": "Fresa, banano, leche condensada y leche de tu elección.", "precio": 161 },
+        { "nombre": "Nutrihabana", "descripcion": "Mantequilla de maní, avena, banano y leche de tu elección.", "precio": 185 }
+      ],
+      "notas": [
+        "Extra de leche vegetal C$30"
+      ]
+    },
+    {
+      "id": "mocktails",
+      "grupo": "Bebidas",
+      "titulo": "Mocktails",
+      "icono": "mocktail",
+      "items": [
+        { "nombre": "Berry Fresh", "descripcion": "Arándanos macerados, jugo de limón, sal y agua gasificada sobre hielo.", "precio": 125 },
+        { "nombre": "Kiwi Fresh", "descripcion": "Kiwi macerado, jugo de limón, sal y agua gasificada sobre hielo.", "precio": 125 },
+        { "nombre": "Fresa Fresh", "descripcion": "Fresa macerada, jugo de limón, sal y agua gasificada sobre hielo.", "precio": 125 },
+        { "nombre": "Cherry Fresh", "descripcion": "Cereza macerada, jugo de limón, sal y agua gasificada sobre hielo.", "precio": 125 },
+        { "nombre": "Funky Mango", "descripcion": "Mango, maracuyá, jugo de limón, sal y agua gasificada sobre hielo.", "precio": 145 },
+        { "nombre": "Citrus Cold Brew", "descripcion": "Cold brew agitado con hielo, limón, miel y sal.", "precio": 185, "favorito": true }
+      ]
+    },
+    {
+      "id": "cocteles",
+      "grupo": "Bebidas",
+      "titulo": "Signature cocktails",
+      "icono": "coctel",
+      "items": [
+        { "nombre": "Carajillo", "descripcion": "Espresso y Licor 43 agitado con hielo.", "precio": 250 },
+        { "nombre": "Coffee Spritz", "descripcion": "Espresso, naranja navel, Kahlúa, agua tónica y romero.", "precio": 250, "favorito": true },
+        { "nombre": "Espresso Martini", "descripcion": "Espresso, vodka y Kahlúa agitado con hielo para una textura espumosa.", "precio": 235 },
+        { "nombre": "Sangría Tinta", "precio": 200 },
+        { "nombre": "Sangría Rosa", "precio": 200 }
+      ]
+    },
+    {
+      "id": "desayunos",
+      "grupo": "Comida",
+      "titulo": "Desayunos & brunch",
+      "icono": "plato",
+      "items": [
+        { "nombre": "Desayuno Típico", "descripcion": "Gallo pinto, huevos revueltos, queso frito, pan y crema dulce.", "precio": 225 },
+        { "nombre": "Gallo Pinto Bowl", "descripcion": "Gallo pinto, huevos revueltos, tocino y hashbrown.", "precio": 247, "favorito": true },
+        { "nombre": "Wrap Desayuno", "descripcion": "Gallo pinto, jamón de pavo ahumado, queso mozzarella y huevos revueltos, acompañado con hashbrown.", "precio": 273 },
+        { "nombre": "Tostadas", "descripcion": "Pan tostado, aguacate, huevos revueltos y queso Philadelphia®.", "precio": 215 },
+        { "nombre": "Bagel Desayuno", "descripcion": "Huevos revueltos, tocino y queso Philadelphia®.", "precio": 232 },
+        { "nombre": "Bagel Royale", "descripcion": "Jamón y queso Philadelphia®.", "precio": 225 },
+        { "nombre": "Bagel Italiano", "descripcion": "Jamón, tomates cherry, queso Philadelphia® y salsa pesto.", "precio": 245 },
+        { "nombre": "Cinnamon Bagel", "descripcion": "Banano, miel, canela y queso Philadelphia®.", "precio": 235 },
+        { "nombre": "Bagel Nutella®", "descripcion": "Banano y Nutella®.", "precio": 225 },
+        { "nombre": "Greek Bowl", "descripcion": "Yogurt griego, granola de la casa, fresa, chía, arándanos, kiwi y banano.", "precio": 235 },
+        { "nombre": "Waffle Nutella®", "descripcion": "2 waffles con arándanos, Nutella® y crema batida.", "precio": 375 },
+        { "nombre": "Pancakes", "descripcion": "2 pancakes con banano, crema batida y salsa de caramelo.", "precio": 345 }
+      ]
+    },
+    {
+      "id": "omelettes",
+      "grupo": "Comida",
+      "titulo": "Omelettes",
+      "icono": "sarten",
+      "con_anterior": true,
+      "items": [
+        { "nombre": "Omelette Clásico", "descripcion": "Jamón de pavo, queso mozzarella y pan.", "precio": 305 },
+        { "nombre": "Omelette Montecarlo", "descripcion": "Jamón de pavo, queso suizo, tomates cherry, salsa marinara y pan.", "precio": 353 },
+        { "nombre": "Omelette Portobello", "descripcion": "Champiñones, tocino, queso cheddar, chiltoma y pan.", "precio": 345 }
+      ]
+    },
+    {
+      "id": "paninis",
+      "grupo": "Comida",
+      "titulo": "Paninis",
+      "icono": "panini",
+      "items": [
+        { "nombre": "Momoto Club", "descripcion": "Jamón de pavo, tocino, aguacate, pesto, queso mozzarella y tomate.", "precio": 271, "favorito": true },
+        { "nombre": "A.M. Club", "descripcion": "Huevo revuelto, tocino, queso cheddar, rúgula, sal y pimienta.", "precio": 258 },
+        { "nombre": "Spicy Chicken", "descripcion": "Pollo, lechuga, aguacate, tomate y salsa chipotle.", "precio": 292, "favorito": true },
+        { "nombre": "Tunacado", "descripcion": "Atún, tomate, lechuga, queso mozzarella y aguacate.", "precio": 345 },
+        { "nombre": "Chicken Caesar", "descripcion": "Lechuga, pollo, queso mozzarella, tomate, cebolla morada y aderezo caesar.", "precio": 283 },
+        { "nombre": "Vegetariano", "descripcion": "Rúgula, pesto, aguacate, queso mozzarella y tomate.", "precio": 263, "vegetariano": true }
+      ],
+      "notas": [
+        "Agrega papas a tu orden por C$45"
+      ]
+    },
+    {
+      "id": "hamburguesas",
+      "grupo": "Comida",
+      "titulo": "Hamburguesas",
+      "icono": "hamburguesa",
+      "con_anterior": true,
+      "items": [
+        { "nombre": "Momoto Bacon", "descripcion": "1/4 de libra de carne de res, bacon, queso cheddar, lechuga, tomate, cebolla morada y salsa de la casa.", "precio": 345 },
+        { "nombre": "Momoto Pepperoni", "descripcion": "1/4 de libra de carne de res, pepperoni, queso suizo, lechuga, tomate, cebolla morada y salsa de la casa.", "precio": 373 },
+        { "nombre": "Flat Burger", "descripcion": "1/4 de libra de carne de res, hongos salteados y tocino sobre queso cheddar, con salsa chipotle.", "precio": 412, "favorito": true },
+        { "nombre": "Mini Hamburguesas (4 unidades)", "descripcion": "Queso cheddar sobre carne de res y lechuga.", "precio": 743 }
+      ],
+      "notas": [
+        "Papas incluidas"
+      ]
+    },
+    {
+      "id": "ensaladas",
+      "grupo": "Comida",
+      "titulo": "Ensaladas",
+      "icono": "ensalada",
+      "items": [
+        { "nombre": "Caesar", "descripcion": "Pollo, jamón de pavo, lechuga, crutones, queso mozzarella, manzana verde y aderezo caesar.", "precio": 355 },
+        { "nombre": "Waldorf", "descripcion": "Manzana verde, lechuga, queso suizo, jamón de pavo, nueces, pasas y aderezo alioli.", "precio": 413 },
+        { "nombre": "Oceánica", "descripcion": "Atún, lechuga, tomate, cebolla morada, pepino, aceite de oliva, limón, sal y pimienta.", "precio": 375 }
+      ]
+    },
+    {
+      "id": "wraps",
+      "grupo": "Comida",
+      "titulo": "Wraps",
+      "icono": "wrap",
+      "items": [
+        { "nombre": "Chicken Caesar", "descripcion": "Pollo, jamón de pavo, tocino, queso mozzarella, lechuga, tomate, cebolla morada y aderezo caesar.", "precio": 345 },
+        { "nombre": "Del Rancho", "descripcion": "Res, queso cheddar, lechuga, tomate, cebolla morada y aderezo ranch.", "precio": 358 },
+        { "nombre": "Vegetariano", "descripcion": "Nueces, aguacate, queso suizo, lechuga, tomate y cebolla morada.", "precio": 307, "vegetariano": true }
+      ]
+    },
+    {
+      "id": "snacks",
+      "grupo": "Comida",
+      "titulo": "Snacks",
+      "icono": "papas",
+      "items": [
+        { "nombre": "Deditos de Mozzarella", "descripcion": "6 deditos de queso mozzarella con salsa marinara y perejil.", "precio": 262 },
+        { "nombre": "Papas Encachimbadas", "descripcion": "Papas wedge con bacon y queso cheddar.", "precio": 302, "favorito": true }
+      ]
+    },
+    {
+      "id": "postres",
+      "grupo": "Comida",
+      "titulo": "Postres",
+      "icono": "postre",
+      "items": [],
+      "notas": [
+        "Pregunta por nuestros postres"
+      ]
+    }
+  ]
+}

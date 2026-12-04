@@ -1,0 +1,15 @@
+# Cloudflare Pages reads this file: rules for how browsers cache and protect the site.
+# Photos, videos, logos: cached for 7 days (they rarely change; rename a file to force an update).
+/assets/*
+  Cache-Control: public, max-age=604800
+
+# The menu data: cached only 5 minutes, so price changes appear quickly.
+/data/*
+  Cache-Control: public, max-age=300
+
+# Basic security headers for every page.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
